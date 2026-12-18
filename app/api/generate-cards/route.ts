@@ -24,7 +24,7 @@ async function callGroq(apiKey: string, title: string, text: string): Promise<st
       'Authorization': `Bearer ${apiKey}`,
     },
     body: JSON.stringify({
-     model: 'openai/gpt-oss-120b',,
+     model: 'openai/gpt-oss-120b',
       messages: [
         {
           role: 'system',
